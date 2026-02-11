@@ -1,0 +1,56 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #faf9f6; /* Fil dişi - çok soft */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.quiz-container {
+    background-color: #ffffff;
+    padding: 30px;
+    width: 420px;
+    border-radius: 14px;
+    text-align: center;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+}
+
+h1 {
+    color: #6f7f6a; /* Koyu ada çayı */
+    margin-bottom: 15px;
+}
+
+#question {
+    color: #4f5f4f;
+    margin-bottom: 10px;
+}
+
+button {
+    display: block;
+    width: 100%;
+    margin: 8px 0;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    background-color: #bfcab8; /* Pastel ada çayı */
+    color: #2f3f2f;
+    font-size: 15px;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+button:hover {
+    background-color: #aeb9a6; /* Çok hafif koyu */
+}
+
+#nextBtn {
+    margin-top: 15px;
+}
+
+#result {
+    margin-top: 18px;
+    font-weight: bold;
+    color: #6f7f6a;
+    line-height: 1.4;
+}
